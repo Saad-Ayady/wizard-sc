@@ -51,6 +51,12 @@ git clone <your-repo>
 cd wizard-sc
 go run wizard-sc.go
 ```
+> or u can use golang installer
+```bash
+go install github.com/Saad-Ayady/wizard-sc@latest
+export PATH=$PATH:$HOME/go/bin
+source ~/.zshrc
+```
 
 ---
 
